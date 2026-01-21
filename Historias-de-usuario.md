@@ -17,3 +17,6 @@
 | [[HU015]]| Gestionar grupos | Como usuario autorizado, quiero acceder al modulo grupos para ver y crear grupos de formación | - |
 | [[HU016]]| Establecer fecha trimestre | Como usuario autorizado, quiero establecer la fecha de inicio y fin del trimestre para definir el periodo académico. | - |
 | [[HU017]]| Cerrar sesión | Como usuario autorizado, quiero cerrar sesión cuando lo desee para salir del sistema. | - |
+| [[HU018]]| Cerrar sesión | Como usuario autorizado, quiero cerrar sesión cuando lo desee para salir del sistema. | - |
+| [[HU019]]| Cerrar sesión | Como usuario autorizado, quiero cerrar sesión cuando lo desee para salir del sistema. | - |
+| [[HU020]]| Cerrar sesión | Como usuario autorizado, quiero cerrar sesión cuando lo desee para salir del sistema. | - |
