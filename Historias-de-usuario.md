@@ -21,6 +21,5 @@
 | [[HU019]]| Gestionar competencias | Como usuario autorizado, quiero crear, editar y desactivar las competencias. | - |
 | [[HU020]]| Gestionar  resultados de aprendizaje (RAE) | Como usuario autorizado, quiero crear, editar, filtrar y desactivar los resultados de aprendizaje (RAE) para administrar su organización académica. | - |
 | [[HU021]]| Gestionar  perfil de usuario | Como usuario autorizado, quiero ver y editar los datos de mi perfil para mantener mi información personal actualizada. | - |
-| [[HU022]]| Gestionar  perfil de usuario | Como usuario autorizado, quiero ver y editar los datos de mi perfil para mantener mi información personal actualizada. | - |
-| [[HU023]]| Gestionar  perfil de usuario | Como usuario autorizado, quiero ver y editar los datos de mi perfil para mantener mi información personal actualizada. | - |
-| [[HU024]]| Gestionar  perfil de usuario | Como usuario autorizado, quiero ver y editar los datos de mi perfil para mantener mi información personal actualizada. | - |
+| [[HU022]]| Descargar reporte | Como usuario autorizado, quiero descargar el reporte del horario en formato PDF para consultarlo y conservarlo en formato digital | - |
+| [[HU023]]| Descargar reporte resumido | Como usuario autorizado, quiero descargar el reporte resumido del horario en formato PDF para para visualizar rápidamente la información principal y facilitar su revisión. | - |
