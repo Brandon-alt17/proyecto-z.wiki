@@ -2,7 +2,4 @@
 
 
 ### Integrantes
-| Nombre | Correo | Usuario |
-|        |        |         |
-|        |        |         |
-|        |        |         |
+| Nombre || Correo || Usuario ||
