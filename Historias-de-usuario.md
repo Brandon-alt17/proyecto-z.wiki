@@ -20,3 +20,4 @@
 | [[HU018]]| Gestionar programas de formación | Como usuario autorizado, quiero crear, editar y desactivar los programas de formación para administrar su organización académica. | - |
 | [[HU019]]| Gestionar competencias | Como usuario autorizado, quiero crear, editar y desactivar las competencias. | - |
 | [[HU020]]| Gestionar  resultados de aprendizaje (RAE) | Como usuario autorizado, quiero crear, editar, filtrar y desactivar los resultados de aprendizaje (RAE) para administrar su organización académica. | - |
+| [[HU021]]| Gestionar  perfil de usuario | Como usuario autorizado, quiero ver y editar los datos de mi perfil para mantener mi información personal actualizada. | - |
