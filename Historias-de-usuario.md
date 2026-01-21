@@ -1,6 +1,6 @@
 | Código | Nombre | Descripción | Responsable |
 |------|--------|-------------|-------------|
-| HU001 | Inicio de sesion  | Como coordinador quiero iniciar sesion en el aplicativo web.  | - |
+| [[HU001]] | Inicio de sesion  | Como coordinador quiero iniciar sesion en el aplicativo web.  | - |
 | HU002 | Gestion de areas  | Como coordinador quiero crear y gestionar las areas de los programas de formacion. | - |
 | HU003 | Gestion de zonas  | como coordinador quiero crear y administrar las zonas de formacion. | - |
 | HU004 | Gestion de instructores  | Como coordinador quiero administrar a los instructores registrados. | - |
