@@ -8,8 +8,12 @@
 | [[HU006]] | Gestionar zonas | Como usuario autorizado, quiero crear, editar y desactivar las zonas de formacion para gestionar su organización. | — |
 | [[HU007]] | Gestionar instructores | Como usuario autorizado, quiero crear, editar y desactivar usuarios con el rol de instructor para administrar su asignación dentro del sistema. | - |
 | [[HU008]] | Gestionar competencias | Como usuario autorizado, quiero crear nuevos programas de formacion con su respectiva competencia y RAEs para añadirlos al horario.  | - |
-| [[HU009]]| Creacion de horario | Como usuario autorizado, quiero crear horarios para registrar la programación de actividades. | - |
+| [[HU009]]| Crear horario | Como usuario autorizado, quiero crear horarios para registrar la programación de actividades. | - |
 | [[HU010]] | Visualizar información sin autenticación | Como visualizador, quiero acceder al sistema sin iniciar sesión ni registrarme para consultar las funcionalidades públicas disponibles. | - |
 | [[HU011]] | Historial | Como usuario autorizado quiero ver el historial de los horarios inactivos para auditoria. | - |
-| HU012 | Solicitar aprobación de horario | Como instructor, quiero enviar un horario creado a revisión para que el coordinador lo valide y se serciore de que no haya conflictos | - |
-| HU013 | Aprobar solicitudes de horario | Como coordinador, quiero aprobar o rechazar un horario para que pueda cumplir con los criterios de aceptación. | - |
+| [[HU012]] | Solicitar aprobación de horario | Como instructor, quiero enviar un horario creado a revisión para que el coordinador lo valide y se serciore de que no haya conflictos | - |
+| [[HU013]]| Aprobar solicitudes de horario | Como coordinador, quiero aprobar o rechazar un horario para que pueda cumplir con los criterios de aceptación. | - |
+| [[HU014]]| Cambiar contraseña  | Como usuario autorizado, quiero poder cambiar y recuperar mi contraseña para recuperar el acceso en caso de olvido. | - |
+| [[HU015]]| Gestionar grupos | Como usuario autorizado, quiero acceder al modulo grupos para ver y crear grupos de formación | - |
+| [[HU016]]| Establecer fecha trimestre | Como usuario autorizado, quiero establecer la fecha de inicio y fin del trimestre para definir el periodo académico. | - |
+| [[HU017]]| Cerrar sesión | Como usuario autorizado, quiero cerrar sesión cuando lo desee para salir del sistema. | - |
