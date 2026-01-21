@@ -1,15 +1,15 @@
 | Código | Nombre | Descripción | Responsable |
 |------|--------|-------------|-------------|
-| [[HU001]] | Inicio de sesion  | Como coordinador quiero iniciar sesion en el aplicativo web.  | - |
-| [[HU002]] | Gestion de areas  | Como coordinador quiero crear y gestionar las areas de los programas de formacion. | - |
-| [[HU003]] | Gestion de zonas  | como coordinador quiero crear y administrar las zonas de formacion. | - |
-| [[HU004]]| Gestion de instructores  | Como coordinador quiero administrar a los instructores registrados. | - |
-| [[HU005]] | Gestion de competencias | Como coordinador quiero añadir nuevos programas de formacion con su respectiva competencia y RAEs.  | — |
-| [[HU006]] | Trimestralizacion | Como coordinador quiero ver horarios para un trimestre. | — |
-| [[HU007]] | Creacion de horario | Como coordinador quiero crear horarios para cada trimestre. | - |
-| [[HU008]] | Historial | Como coordinador quiero ver el historial de los horarios inactivos de los trimetres anteriores.  | - |
-| [[HU009]]| Gestion de solicitudes | Como coordinador quiero aprobar las solicitudes de horarios para un trimestre. | - |
-| [[HU010]] | Contraseña | Como coordinador quiero cambiar y recuperar mi contraseña. | - |
-| [[HU011]] | Gestion de grupos | Como coordinador quiero acceder al modulo grupos para ver y crear grupos de formacion. | - |
-| HU012 | Establecer fecha trimestre | Como coordinador quiero establecer la fecha de inicio y fin del trimestre. | - |
-| HU013 | Devolucion de solicitudes de horarios | Como coordinador quiero devolver un horario errado con un comentario para su correcion. | - |
+| [[HU001]] | Ver horarios  | Como usuario del sistema, quiero visualizar los horarios para conocer la programación disponible.  | - |
+| [[HU002]] | Crear coordinadores  | Como administrador, quiero crear usuarios con el rol de coordinador para asignar responsabilidades dentro del sistema. | - |
+| [[HU003]] | Crear instructores | Como usuario con permiso de gestión, quiero crear usuarios con el rol de intructor para asignar responsabilidades dentro del sistema. | - |
+| [[HU004]]| Iniciar sesión | Como usuario autorizado, quiero iniciar sesión en la aplicación web para acceder a las funcionalidades del sistema. | - |
+| [[HU005]] | Gestionar áreas | Como usuario autorizado, quiero crear, editar y desactivar las áreas de los programas de formación para gestionar su organización.  | — |
+| [[HU006]] | Gestionar zonas | Como usuario autorizado, quiero crear, editar y desactivar las zonas de formacion para gestionar su organización. | — |
+| [[HU007]] | Gestionar instructores | Como usuario autorizado, quiero crear, editar y desactivar usuarios con el rol de instructor para administrar su asignación dentro del sistema. | - |
+| [[HU008]] | Gestionar competencias | Como usuario autorizado, quiero crear nuevos programas de formacion con su respectiva competencia y RAEs para añadirlos al horario.  | - |
+| [[HU009]]| Creacion de horario | Como usuario autorizado, quiero crear horarios para registrar la programación de actividades. | - |
+| [[HU010]] | Visualizar información sin autenticación | Como visualizador, quiero acceder al sistema sin iniciar sesión ni registrarme para consultar las funcionalidades públicas disponibles. | - |
+| [[HU011]] | Historial | Como usuario autorizado quiero ver el historial de los horarios inactivos para auditoria. | - |
+| HU012 | Solicitar aprobación de horario | Como instructor, quiero enviar un horario creado a revisión para que el coordinador lo valide y se serciore de que no haya conflictos | - |
+| HU013 | Aprobar solicitudes de horario | Como coordinador, quiero aprobar o rechazar un horario para que pueda cumplir con los criterios de aceptación. | - |
