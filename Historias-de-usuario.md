@@ -17,6 +17,6 @@
 | [[HU015]]| Gestionar grupos | Como usuario autorizado, quiero acceder al modulo grupos para ver y crear grupos de formación | - |
 | [[HU016]]| Establecer fecha trimestre | Como usuario autorizado, quiero establecer la fecha de inicio y fin del trimestre para definir el periodo académico. | - |
 | [[HU017]]| Cerrar sesión | Como usuario autorizado, quiero cerrar sesión cuando lo desee para salir del sistema. | - |
-| [[HU018]]| Cerrar sesión | Como usuario autorizado, quiero cerrar sesión cuando lo desee para salir del sistema. | - |
-| [[HU019]]| Cerrar sesión | Como usuario autorizado, quiero cerrar sesión cuando lo desee para salir del sistema. | - |
-| [[HU020]]| Cerrar sesión | Como usuario autorizado, quiero cerrar sesión cuando lo desee para salir del sistema. | - |
+| [[HU018]]| Gestionar programas de formación | Como usuario autorizado, quiero crear, editar y desactivar los programas de formación para administrar su organización académica. | - |
+| [[HU019]]| Gestionar competencias | Como usuario autorizado, quiero crear, editar y desactivar las competencias. | - |
+| [[HU020]]| Gestionar  resultados de aprendizaje (RAE) | Como usuario autorizado, quiero crear, editar, filtrar y desactivar los resultados de aprendizaje (RAE) para administrar su organización académica. | - |
