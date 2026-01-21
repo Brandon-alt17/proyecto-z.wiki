@@ -7,7 +7,7 @@
 | [[HU005]] | Gestionar áreas | Como usuario autorizado, quiero crear, editar y desactivar las áreas de los programas de formación para gestionar su organización.  | — |
 | [[HU006]] | Gestionar zonas | Como usuario autorizado, quiero crear, editar y desactivar las zonas de formacion para gestionar su organización. | — |
 | [[HU007]] | Gestionar instructores | Como usuario autorizado, quiero crear, editar y desactivar usuarios con el rol de instructor para administrar su asignación dentro del sistema. | - |
-| [[HU008]] | Gestionar competencias | Como usuario autorizado, quiero crear nuevos programas de formacion con su respectiva competencia y RAEs para añadirlos al horario.  | - |
+| [[HU008]] | Gestionar cargas excel | Como usuario autorizado, quiero importar programas, competencias y RAE desde un archivo Excel para cargar la información de forma masiva en el sistema. | - |
 | [[HU009]]| Crear horario | Como usuario autorizado, quiero crear horarios para registrar la programación de actividades. | - |
 | [[HU010]] | Visualizar información sin autenticación | Como visualizador, quiero acceder al sistema sin iniciar sesión ni registrarme para consultar las funcionalidades públicas disponibles. | - |
 | [[HU011]] | Historial | Como usuario autorizado quiero ver el historial de los horarios inactivos para auditoria. | - |
