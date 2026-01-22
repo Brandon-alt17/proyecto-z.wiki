@@ -4,7 +4,7 @@
 ### Integrantes
 | Nombre | Correo | Usuario |
 | :--- | :--- | :--- |
-| -- | [julianchin1226@gmail.com](mailto:julianchin1226@gmail.com) | -- |
+| -- | [julianchin1226@gmail.com](mailto:julianchin1226@gmail.com) | [Osopardo1226](https://github.com/Osopardo1226) |
 | -- | -- | -- |
 | -- | -- | -- |
 | -- | -- | -- |
