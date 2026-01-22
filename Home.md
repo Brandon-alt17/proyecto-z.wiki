@@ -6,7 +6,7 @@
 | :--- | :--- | :--- |
 | Julian Osorio | [julianchin1226@gmail.com](mailto:julianchin1226@gmail.com) | [Osopardo1226](https://github.com/Osopardo1226) |
 | Isaac Echeverry García | [isaacecheverry53@gmail.com](mailto:isaacecheverry53@gmail.com) | [EGIsaac](https://github.com/EGIsaac) |
-| -- | [hh.andress78@gmail.com](mailto:hh.andress78@gmail.com) | -- |
+| Kevin Andrés Duarte | [hh.andress78@gmail.com](mailto:hh.andress78@gmail.com) | -- |
 | Laura Rubio | [lauracrubiov@gmail.com](mailto:lauracrubiov@gmail.com) | [Laucrv](https://github.com/Laucrv) |
 | -- | [lchernandez4474@gmail.com](mailto:lchernandez4474@gmail.com) | -- |
 | -- | [sotojuanes15@gmail.com](mailto:sotojuanes15@gmail.com) | -- |
