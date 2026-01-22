@@ -13,8 +13,8 @@
 | Kevin Leandro Muñoz Duque | [kevinx7276@gmail.com](mailto:kevinx7276@gmail.com) | [Kevinx7276](https://github.com/Kevinx7276) |
 | Juan José Candamil Pérez | [yomacjc@gmail.com](mailto:yomacjc@gmail.com) | [Candamil-Print](https://github.com/Candamil-Print) |
 | Jhonatan Stiven Acevedo Mendoza | [jhonatanacevedo1215@gmail.com](mailto:jhonatanacevedo1215@gmail.com) | [Jhonatan1217](https://github.com/Jhonatan1217)  |
-| -- | -- | -- |
-| -- | -- | -- |
-| -- | -- | -- |
-| -- | -- | -- |
-| -- | -- | -- |
+| Samuel Monsalve Gomez | [Monsalvegomezsamuel2@gmail.com](mailto:Monsalvegomezsamuel2@gmail.com) | [SamuelMG1088](https://github.com/SamuelMG1088) |
+| Lisseth Soto Monsalve | [lisisotomonsalve@gmail.com](mailto:lisisotomonsalve@gmail.com) | [Liss-sir ](https://github.com/Liss-sir )|
+| Santiago Hernández Becerra | [santiagohernandezbecerra@gmail.com](mailto:santiagohernandezbecerra@gmail.com) | [santiago-hb](https://github.com/santiago-hb) |
+| Brandon Stiven Becerra Rangel | [brandonstivenbecerrarangel@gmail.com](mailto:brandonstivenbecerrarangel@gmail.com) | [ Brandon-alt17 ](https://github.com/Brandon-alt17 ) |
+| Valentina Tapasco Tapasco | [valentapascota12@gmail.com](mailto:valentapascota12@gmail.com) | [ valu180 ](https://github.com/valu180) |
