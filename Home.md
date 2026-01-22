@@ -5,6 +5,6 @@
 | Nombre | Correo | Usuario |
 | :--- | :--- | :--- |
 | Julian Osorio | [julianchin1226@gmail.com](mailto:julianchin1226@gmail.com) | [Osopardo1226](https://github.com/Osopardo1226) |
-| -- | -- | -- |
+| -- | [isaacecheverry53@gmail.com](mailto:isaacecheverry53@gmail.com) | -- |
 | -- | -- | -- |
 | -- | -- | -- |
