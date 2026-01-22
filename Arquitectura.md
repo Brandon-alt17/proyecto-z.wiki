@@ -3,10 +3,10 @@
 # Estructura carpetas 
 # Resumen rápido de roles 
 # Diagrama de clase 
-<img width="700" height="700" alt="Image" src="https://github.com/user-attachments/assets/c5f82a29-72ca-46fd-887e-a8cbb3907441" />
+<img width="800" height="700" alt="Image" src="https://github.com/user-attachments/assets/c5f82a29-72ca-46fd-887e-a8cbb3907441" />
 
 # Diagrama MER
-<img width="700" height="765" alt="Image" src="https://github.com/user-attachments/assets/0c86ddb4-aafc-4f5e-8f36-5aee13ad794a" />
+<img width="800" height="765" alt="Image" src="https://github.com/user-attachments/assets/0c86ddb4-aafc-4f5e-8f36-5aee13ad794a" />
 
 # Diagrama de flujo 
 <img width="700" height="700" alt="Image" src="https://github.com/user-attachments/assets/70e27f97-1c35-44b9-894d-4d78e80132bf" />
