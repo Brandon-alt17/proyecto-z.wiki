@@ -11,3 +11,5 @@
 # Diagrama de flujo 
 <img width="700" height="700" alt="Image" src="https://github.com/user-attachments/assets/70e27f97-1c35-44b9-894d-4d78e80132bf" />
 
+# Casos de uso
+<img width="900" height="900" alt="Image" src="https://github.com/user-attachments/assets/fc530f14-db24-4b4c-97e2-41678f5a391d" />
