@@ -12,4 +12,4 @@
 <img width="700" height="700" alt="Image" src="https://github.com/user-attachments/assets/70e27f97-1c35-44b9-894d-4d78e80132bf" />
 
 # Casos de uso
-<img width="900" height="900" alt="Image" src="https://github.com/user-attachments/assets/18936801-783a-4c30-82c5-21a0eb525f4b" />
+<img width="800" height="800" alt="Image" src="https://github.com/user-attachments/assets/18936801-783a-4c30-82c5-21a0eb525f4b" />
