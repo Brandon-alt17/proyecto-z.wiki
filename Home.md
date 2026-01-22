@@ -6,13 +6,13 @@
 | :--- | :--- | :--- |
 | Julian Osorio | [julianchin1226@gmail.com](mailto:julianchin1226@gmail.com) | [Osopardo1226](https://github.com/Osopardo1226) |
 | Isaac Echeverry García | [isaacecheverry53@gmail.com](mailto:isaacecheverry53@gmail.com) | [EGIsaac](https://github.com/EGIsaac) |
-| Kevin Andrés Duarte | [hh.andress78@gmail.com](mailto:hh.andress78@gmail.com) | -- |
-| Laura Rubio | [lauracrubiov@gmail.com](mailto:lauracrubiov@gmail.com) | [Laucrv](https://github.com/Laucrv) |
-| -- | [lchernandez4474@gmail.com](mailto:lchernandez4474@gmail.com) | -- |
-| -- | [sotojuanes15@gmail.com](mailto:sotojuanes15@gmail.com) | -- |
-| -- | [kevinx7276@gmail.com](mailto:kevinx7276@gmail.com) | -- |
-| -- | -- | -- |
-| -- | -- | -- |
+| Kevin Andrés Duarte Hurtado| [hh.andress78@gmail.com](mailto:hh.andress78@gmail.com) | [Kev-dev-v](https://github.com/Kev-dev-v) |
+| Laura Catalina Rubio Villa | [lauracrubiov@gmail.com](mailto:lauracrubiov@gmail.com) | [Laucrv](https://github.com/Laucrv) |
+| Luis Carlos Hernández Henao| [lchernandez4474@gmail.com](mailto:lchernandez4474@gmail.com) | [Astherdev](https://github.com/Astherdev) |
+| Juan Esteban Soto Cardona | [juanestebansotoc8@gmail.com](mailto:juanestebansotoc8@gmail.com) | [juanessoto17](https://github.com/juanessoto17) |
+| Kevin Leandro Muñoz Duque | [kevinx7276@gmail.com](mailto:kevinx7276@gmail.com) | [Kevinx7276](https://github.com/Kevinx7276) |
+| Juan José Candamil Pérez | [yomacjc@gmail.com](mailto:yomacjc@gmail.com) | [Candamil-Print](https://github.com/Candamil-Print) |
+| Jhonatan Stiven Acevedo Mendoza | [jhonatanacevedo1215@gmail.com](mailto:jhonatanacevedo1215@gmail.com) | [Jhonatan1217](https://github.com/Jhonatan1217)  |
 | -- | -- | -- |
 | -- | -- | -- |
 | -- | -- | -- |
