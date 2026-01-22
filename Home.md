@@ -9,3 +9,5 @@
 | -- | [hh.andress78@gmail.com](mailto:hh.andress78@gmail.com) | -- |
 | Laura Rubio | [lauracrubiov@gmail.com](mailto:lauracrubiov@gmail.com) | [Laucrv](https://github.com/Laucrv) |
 | -- | [lchernandez4474@gmail.com](mailto:lchernandez4474@gmail.com) | -- |
+| -- | [sotojuanes15@gmail.com](mailto:sotojuanes15@gmail.com) | -- |
+| -- | [kevinx7276@gmail.com](mailto:kevinx7276@gmail.com) | -- |
