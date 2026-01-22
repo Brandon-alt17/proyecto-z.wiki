@@ -4,7 +4,7 @@
 ### Integrantes
 | Nombre | Correo | Usuario |
 | :--- | :--- | :--- |
-| -- | -- | -- |
+| -- | [julianchin1226@gmail.com](mailto:julianchin1226@gmail.com) | -- |
 | -- | -- | -- |
 | -- | -- | -- |
 | -- | -- | -- |
