@@ -11,3 +11,10 @@
 | -- | [lchernandez4474@gmail.com](mailto:lchernandez4474@gmail.com) | -- |
 | -- | [sotojuanes15@gmail.com](mailto:sotojuanes15@gmail.com) | -- |
 | -- | [kevinx7276@gmail.com](mailto:kevinx7276@gmail.com) | -- |
+| -- | -- | -- |
+| -- | -- | -- |
+| -- | -- | -- |
+| -- | -- | -- |
+| -- | -- | -- |
+| -- | -- | -- |
+| -- | -- | -- |
