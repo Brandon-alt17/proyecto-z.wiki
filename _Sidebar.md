@@ -13,3 +13,5 @@
      
       
 * [[Reglas del negocio]]
+* [[Especificación]]
+* [[Diseño técnico]]
