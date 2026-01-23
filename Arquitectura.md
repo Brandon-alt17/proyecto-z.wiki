@@ -8,7 +8,7 @@
 # Diagrama MER Fase 1
 <img width="800" height="765" alt="Image" src="https://github.com/user-attachments/assets/0c86ddb4-aafc-4f5e-8f36-5aee13ad794a" />
 
-#Diagrama MER Fase 2
+# Diagrama MER Fase 2
 <img width="1000" height="500" alt="Image" src="https://github.com/user-attachments/assets/5a36c94b-6771-4cb8-815c-c9aab81e2716" />
 
 # Diagrama de Flujo Fase 1
