@@ -2,8 +2,11 @@
 # Explicación de flujo
 # Estructura carpetas 
 # Resumen rápido de roles 
-# Diagrama de clase 
+# Diagrama de clase Fase 1
 <img width="800" height="700" alt="Image" src="https://github.com/user-attachments/assets/c5f82a29-72ca-46fd-887e-a8cbb3907441" />
+
+# Diagrama de clase Fase 2
+<img width="1000" height="500" alt="Image" src="https://github.com/user-attachments/assets/1d90cb35-34c1-49cd-9001-a20dd4c4f3bd" />
 
 # Diagrama MER Fase 1
 <img width="800" height="765" alt="Image" src="https://github.com/user-attachments/assets/0c86ddb4-aafc-4f5e-8f36-5aee13ad794a" />
