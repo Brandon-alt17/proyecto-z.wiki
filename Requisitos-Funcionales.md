@@ -1,6 +1,6 @@
-| No. de <br>requerimiento| Nombre requerimiento|
-| :--- | :--- |
-| RF-1| El sistema tendrá una landing page |
+| No. de <br>requerimiento| Nombre requerimiento| Descripción funcional de requerimiento |
+| :--- | :--- | :--- |
+| RF-1| El sistema tendrá una landing page ||
 | RF-2| El usuario podrá visualizar el horario de cada zona |
 | RF-3| El sistema permite al usuario agregar información a un espacio libre del horario|
 | RF-4| El sistema permite al usuario actualizar la información que aparece en un campo ocupado del horario|
@@ -25,9 +25,9 @@
 | RF-23| El sistema permite al usuario cambiar el estado de trimestre|
 
 **Requisitos agregados para la Fase 2 del proyecto**
-| No. de <br>requerimiento| Nombre requerimiento|
-| :--- | :--- |
-| RF-24| El sistema permitirá visualizar la cantidad de horas por bloque de clase|
+| No. de <br>requerimiento| Nombre requerimiento| Descripción funcional de requerimiento |
+| :--- | :--- | :--- |
+| RF-24| El sistema permitirá visualizar la cantidad de horas por bloque de clase| El sistema calculará automáticamente las horas (TIME) del bloque de clases según los seleccionados y se mostrarán en el horario|
 | RF-25| El sistema sumará automáticamente dos horas de trabajo autónomo en las horas por bloque.|
 | RF-26| El horario incluirá la información de la actividad del proyecto|
 | RF-27| El horario contará con la información de la temática impartida en esa disponibilidad|
@@ -83,7 +83,3 @@
 | RF-77| El sistema permitirá a los roles Coordinador e Instructor ver y editar sus datos desde el módulo perfil.
 | RF-78| El sistema contará con una landing page que permite al usuario iniciar sesión o acceder como visitante.
 | RF-79| El sistema validará, al momento de registrar un instructor, que no exista previamente uno con la misma información, con el fin de evitar registros duplicados. 
-
-**Requisitos agregados para la Fase 2 del proyecto**
-| No. de <br>requerimiento| Nombre requerimiento|
-| :--- | :--- |
