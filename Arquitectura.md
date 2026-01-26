@@ -20,5 +20,15 @@
 ### Diagrama de Flujo Fase 2
 <img width="1000" height="500" alt="Image" src="https://github.com/user-attachments/assets/cded682b-8600-4ac1-b211-c2d5366c9ae0" />
 
-### Casos de uso
+### Casos de uso Fase 1
 <img width="800" height="800" alt="Image" src="https://github.com/user-attachments/assets/18936801-783a-4c30-82c5-21a0eb525f4b" />
+
+# Casos de uso Fase 2
+## Inicio sesion
+<img width="631" height="771" alt="Image" src="https://github.com/user-attachments/assets/82b8b9e1-96cc-4e46-9eab-ba7b892dfd98" />
+
+## Gestion administrativa
+<img width="630" height="961" alt="Image" src="https://github.com/user-attachments/assets/b077cf7b-e786-4f1f-ab8c-68646aa5a12c" />
+
+## Trimestralizacion
+<img width="590" height="971" alt="Image" src="https://github.com/user-attachments/assets/8811545f-5502-4515-960f-790898c3f102" />
