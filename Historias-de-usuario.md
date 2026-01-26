@@ -23,4 +23,3 @@
 | [[HU021]]| Gestionar  perfil de usuario | Como usuario autorizado, quiero ver y editar los datos de mi perfil para mantener mi información personal actualizada. |  |
 | [[HU022]]| Descargar reporte | Como usuario autorizado, quiero descargar el reporte del horario en formato PDF para consultarlo y conservarlo en formato digital | egEGisaac |
 | [[HU023]]| Descargar reporte resumido | Como usuario autorizado, quiero descargar el reporte resumido del horario en formato PDF para para visualizar rápidamente la información principal y facilitar su revisión. | kev-dev-v |
-| [[HU024]]| Actualizar horario | Como usuario autorizado, quiero actualizar el horario para editar informacion incorrecta|  |
