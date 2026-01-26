@@ -1,1 +1,1 @@
-Aquí va el prototipo
+Aquí irá el link del prototipado FUNCIONAL en FIGMA
