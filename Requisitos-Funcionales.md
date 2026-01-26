@@ -28,58 +28,59 @@
 | No. de <br>requerimiento| Nombre requerimiento| Descripción funcional de requerimiento |
 | :--- | :--- | :--- |
 | RF-24| El sistema permitirá visualizar la cantidad de horas por bloque de clase| El sistema calculará automáticamente las horas (TIME) del bloque de clases según los seleccionados y se mostrarán en el horario.|
-| RF-25| El sistema sumará automáticamente dos horas de trabajo autónomo en las horas por bloque.|
-| RF-26| El horario incluirá la información de la actividad del proyecto|
-| RF-27| El horario contará con la información de la temática impartida en esa disponibilidad|
-| RF-28| El sistema permitirá exportar en PDF el reporte resumido del horario mediante un botón de descarga disponible en la vista Horarios .|
-| RF-29| El sistema validará si un instructor tiene un bloque ocupado en otro horario antes de permitir la creación de la trimestralización.|
-| RF-30| El rol coordinador podrá devolver el horario justificando el por qué en el módulo solicitudes.|
-| RF-31| El sistema tendrá un módulo llamado solicitudes en el cual se podrán ver los horarios devueltos, aprobados y pendientes, visibles para rol de coordinador e instructor.|
-| RF-32| El sistema permitirá registrar el tiempo de duración del trimestre.|
-| RF-33| El estado inicial de cada horario será pendiente.|
-| RF-34| El estado de los horarios se actualizará automáticamente al ser devuelto, enviado por primera vez o aprobado|
-| RF-35| El sistema no permitirá la edición de los horarios en estado pendiente o aprobado.|
-| RF-36| En el sistema se modificará el formulario “Crear trimestralización” en la vista Horarios.|
-| RF-37| El sistema permitirá reenviar los horarios devueltos.|
-| RF-38| El sistema enviará un aviso inmediato por correo electrónico al instructor informando la validación de su horario. |
-| RF-39| El sistema permitirá redireccionar al módulo de horarios editable desde el módulo de solicitudes.|
-| RF-40| El rol coordinador podrá aprobar los horarios.|
-| RF-41| El rol coordinador tendrá acceso completo a todos los módulos de la aplicación.|
-| RF-42| El rol instructor podrá crear horarios.|
-| RF-43| El rol visualizador solo podrá visualizar el módulo horarios con restricciones.|
-| RF-44| El rol visualizador podrá ingresar al sistema sin iniciar sesión.|
-| RF-45| El rol administrador podrá crear cuentas de rol instructor.|
-| RF-46| El rol instructor podrá enviar la trimestralización al rol coordinador.|
-| RF-47| El rol instructor sólo podrá crear una trimestralización dependiendo de su área asignada.|
-| RF-48| El rol instructor podrá iniciar sesión. |
-| RF-49| El rol coordinador podrá cambiar y recuperar contraseña.|
-| RF-50| La contraseña deberá tener caracteres especiales para su seguridad.|
-| RF-51| La contraseña será el documento de identidad al ser una cuenta nueva hasta que se haga el cambio de contraseña.|
-| RF-52| El sistema permitirá habilitar o inhabilitar la visualización de la contraseña  al momento del login.|
-| RF-53| El rol coordinador puede iniciar sesión.|
-| RF-54| El rol administrador podrá crear los usuarios coordinadores.|
-| RF-55| En el sistema solo se podrá tener un administrador registrado.|
-| RF-56| Se reestructurará el nombre de los campos que hagan mención a “ficha” y se cambiará a grupo de aprendices.|
-| RF-57| El  rol instructor podrá asociar un líder de grupo a cada grupo de aprendices.|
-| RF-58| El sistema tendrá el módulo de grupos en el cuál se podrá administrar y visualizar los datos de los grupos.|
-| RF-59| El sistema tendrá el módulo grupos a la cual podrán acceder los roles: Instructores, Coordinador.|
-| RF-60| El sistema permitirá registrar grupos a través de un formulario en la vista Grupos.|
-| RF-61| El sistema no permitirá registrar más de un grupo con el mismo número de grupo.|
-| RF-62| El sistema rellenará los campos de los datos de los grupos en el formulario “Crear trimestralización” usando el número de grupo.|
-| RF-63| El sistema verificará que el programa de formación del grupo corresponda con el nivel.|
-| RF-64| Comprobar los componentes curriculares de los programas.|
-| RF-65| Se reestructurará el nombre del campo “descripción” y ahora se llamará justificación.|
-| RF-66| El sistema permitirá seleccionar la modalidad de formación ( Presencial, Virtual, A distancia).|
-| RF-67| El sistema permitirá seleccionar los niveles de formación:  técnico, tecnólogo, auxiliar y operario.|
-| RF-68| El sistema mostrará los programas de formación dependiendo del nivel del grupo.|
-| RF-69| El sistema mostrará un badge de notificación en el ícono del módulo solicitudes cuando existan elementos pendientes de revisión.|
-| RF-70| El rol instructor podrá cambiar y recuperar contraseña.|
-| RF-71| El sistema monitoreará la carga horaria de los instructores para no sobrepasar sus límites de hora según su tipo de contrato.|
-| RF-72| El sistema monitoreará las actividades extracurriculares de los instructores para que con estas no excedan su carga horaria.|
-| RF-73| El sistema deberá de filtrar las zonas por el área.|
-| RF-74| Los roles coordinador, administrador e instructor podrán cerrar sesión cuando lo deseen.|
-| RF-75| Para todos los roles la sesión se cerrará automáticamente después de 30 minutos de inactividad.|
-| RF-76| El sistema permitirá filtrar el módulo de historial por: Zona, Área, Trimestre, Fecha.|
-| RF-77| El sistema permitirá a los roles Coordinador e Instructor ver y editar sus datos desde el módulo perfil.|
-| RF-78| El sistema contará con una landing page que permite al usuario iniciar sesión o acceder como visitante.|
-| RF-79| El sistema validará, al momento de registrar un instructor, que no exista previamente uno con la misma información, con el fin de evitar registros duplicados.|
+| RF-25| El sistema sumará automáticamente dos horas de trabajo autónomo en las horas por bloque.| El sistema deberá añadir dos horas de trabajo autónomo en las horas calculadas para cada bloque de clases.|
+| RF-26| El horario incluirá la información de la actividad del proyecto| El usuario podrá visualizar en el horario la información del instructor, grupo, competencia, RAE(s) y actividad del proyecto.|
+| RF-27| El horario contará con la información de la temática impartida en esa disponibilidad| El usuario podrá visualizar como consideración adicional en la información del horario  la temática que se impartirá en la zona en el cronograma establecido.|
+| RF-28| El sistema permitirá exportar en PDF el reporte resumido del horario mediante un botón de descarga disponible en la vista Horarios.| Al presionar el botón, el sistema genera un archivo con la información: <br><br><br>-Días(DATE) <br>-Hora inicio (TIME) <br>-Hora fin (TIME) <br>-Instructor (VARCHAR) <br>-Grupo (INT) <br>-Competencia(VARCHAR) <br>-Zona (INT) <br><br>La información se presenta en formato de tabla y se muestra ordenada por día y hora de inicio de forma ascendente.|
+| RF-29| El sistema validará si un instructor tiene un bloque ocupado en otro horario antes de permitir la creación de la trimestralización.| El sistema valida si un instructor tiene un bloque ocupado en otro horario antes de permitir la creación de la trimestralización para evitar múltiples asignaciones en la misma franja horaria.|
+| RF-30| El rol coordinador podrá devolver el horario justificando el por qué en el módulo solicitudes.| El sistema le mostrará al rol coordinador un popup al darle clic a rechazar horario en el cual debera escribir una justificacion de porque no acepta el horario y enviarlo al  respectivo instructor que lo hizo.| 
+| RF-31| El sistema tendrá un módulo llamado solicitudes en el cual se podrán ver los horarios devueltos, aprobados y pendientes, visibles para rol de coordinador e instructor.| El sistema tendrá un módulo de solicitudes de horarios: aprobados, devueltos y pendientes, con los estados devueltos y pendientes permanentes hasta que cambie su estado sin posibilidad de eliminación y aprobados estando por un tiempo predeterminado (5 días) <br><br>También esto se añadirá al historial, registrando  horarios aprobados. <br>comentario de rechazo: (TEXT)|
+| RF-32| El sistema permitirá registrar el tiempo de duración del trimestre.| El coordinador podrá tener la funcionalidad para registrar la fecha de inicio y finalización del trimestre, restringiendo su acceso y edición exclusivamente al rol de Coordinador.|
+| RF-33| El estado inicial de cada horario será pendiente.| El estado inicial de todos los horarios la primera vez de su envio sera pendiente y cambiara segun la aprobación o devolución del mismo.|
+| RF-34| El estado de los horarios se actualizará automáticamente al ser devuelto, enviado por primera vez o aprobado| El estado de los horarios se actualiza automáticamente dependiendo de las acciones del rol coordinador, imposibilitando que el estado se cambie manualmente, siendo las actualizaciones automáticas las siguientes: <br><br>horario se envia por primera vez  ->  estado pendiente <br>horario es aprobado por el coordinador  ->  estado aprobado <br>horario es devuelto por el coordinador  ->  estado devuelto|
+| RF-35| El sistema no permitirá la edición de los horarios en estado pendiente o aprobado.| Los horarios no se podrán editar una vez enviados al coordinador, ni tampoco podrán ser editados en estado aprobado o pendiente.|
+| RF-36| En el sistema se modificará el formulario “Crear trimestralización” en la vista Horarios.| Se reestructurará el orden de los inputs colocando como primer dato a pedir el número de grupo.|
+| RF-37| El sistema permitirá reenviar los horarios devueltos.| Los datos editables del reenvío son: <br><br>- Instructor <br>- Ficha <br>- Competencia <br>- Resultados de aprendizaje|
+| RF-38| El sistema enviará un aviso inmediato por correo electrónico al instructor informando la validación de su horario. | El sistema enviará un breve aviso al correo electrónico del instructor, indicando si su propuesta de horario ha sido aprobada o no.|
+| RF-39| El sistema permitirá redireccionar al módulo de horarios editable desde el módulo de solicitudes.| Al querer editar un horario devuelto el sistema redireccionará al instructor al módulo de horario editable.|
+| RF-40| El rol coordinador podrá aprobar los horarios.| Se implementara el rol de coordinador, el cual será el único autorizado para aprobar horarios, añadiendo también opción de acción cuando dicho horario se apruebe  siendo visible para el rol visualizador, instructor y coordinador.|
+| RF-41| El rol coordinador tendrá acceso completo a todos los módulos de la aplicación.| El rol coordinador podrá tener acceso total a todos los módulos, siendo este el único habilitado para registrar y avalar horarios.|
+| RF-42| El rol instructor podrá crear horarios.| Se implementará el rol Instructor con permisos para crear horarios y enviarlos a aprobar, pudiendo también editarlos en caso de cambio o rechazo por parte del rol coordinador.|
+| RF-43| El rol visualizador solo podrá visualizar el módulo horarios con restricciones.| El visualizador solo podrá ver la vista de horarios y puede hacer las siguientes acciones: <br><br>-Filtrar área <br>-Filtrar zona <br>-Descargar PDF <br>-Descargar PDF resumido.|
+| RF-44| El rol visualizador podrá ingresar al sistema sin iniciar sesión.| El visualizador podrá ingresar al sistema sin iniciar sesión.|
+| RF-45| El rol administrador podrá crear cuentas de rol instructor.| El coordinador podrá crear al usuario (instructor) completando los campos de: <br><br>-nombre completo (VARCHAR) <br>-Número de documento(INT) <br>-Correo electrónico(VARCHAR) <br>-Tipo de instructor (VARCHAR) <br>- tipo de contrato (ENUM) <br>-actividades extracurriculares (ENUM) -> número de horas actividad (INT)|
+| RF-46| El rol instructor podrá enviar la trimestralización al rol coordinador.| El usuario podrá enviar el horario al coordinador.|
+| RF-47| El rol instructor sólo podrá crear una trimestralización dependiendo de su área asignada.| El rol instructor sólo podrá crear una trimestralización dependiendo de su área asignada.|
+| RF-48| El rol instructor podrá iniciar sesión. | El usuario (instructor) puede iniciar sesión suministrando el correo electrónico (VARCHAR) y la contraseña (VARCHAR) que equivale al documento del usuario (instructor).|
+| RF-49| El rol coordinador podrá cambiar y recuperar contraseña.| El usuario (instructor) puede cambiar la contraseña (VARCHAR) al momento de ingresar por primera vez  al darle click a “olvidaste tu contraseña?”, se le mandará al correo electrónico (VARCHAR) un mensaje con un botón de direccionamiento que lo llevará a un módulo para ingresar la contraseña nueva.| 
+| RF-50| La contraseña deberá tener caracteres especiales para su seguridad.| La contraseña deberá tener mínimo uno de cada uno de los siguientes caracteres especiales:<br>una mayúscula <br>un número <br>un mínimo de 8 caracteres|
+| RF-51| La contraseña será el documento de identidad al ser una cuenta nueva hasta que se haga el cambio de contraseña.| El criterio de seguridad para la contraseña se ignorara cuando se registre un usuario por primera vez, sin embargo empezará a aplicar cuando se recupere la contraseña por primera vez.|
+| RF-52| El sistema permitirá habilitar o inhabilitar la visualización de la contraseña  al momento del login.| Al momento de ingresar la contraseña al iniciar sesión el usuario(instructor) y administrador(coordinador) podrá tener la opción de habilitar o inhabilitar la visualización de la contraseña al darle click al recuadro de ver contraseña.|
+| RF-53| El rol coordinador puede iniciar sesión.| El  ROL coordinador puede iniciar sesión con el correo electrónico y con la contraseña que por defecto sería su número de documento, al momento de ingresar por primera vez, el sistema lo obligará a cambiar la contraseña.|
+| RF-54| El rol administrador podrá crear los usuarios coordinadores.| El administrador podrá crear al usuario (Coordinador) completando los campos de:<br><br>-nombre completo(VARCHAR) <br>-Número de documento(INT) <br>-Correo electrónico(VARCHAR) <br>-Área del coordinador(VARCHAR)|
+| RF-55| En el sistema solo se podrá tener un administrador registrado.| Solo se tendrá un rol administrador.|
+| RF-56| Se reestructurará el nombre de los campos que hagan mención a “ficha” y se cambiará a grupo de aprendices.| El sistema recibirá un cambio de terminología de manera global en la interfaz de usuario  sustituyendo el término ficha por grupo de aprendices.| 
+| RF-57| El  rol instructor podrá asociar un líder de grupo a cada grupo de aprendices.| El sistema debe permitir al rol instructor asociar un líder de grupo a cada grupo de aprendices.|
+| RF-58| El sistema tendrá el módulo de grupos en el cuál se podrá administrar y visualizar los datos de los grupos.| Los datos que tendrán los grupos en la vista grupos será: <br><br>-Número grupo (INT) <br>-Trimestre grupo (VARCHAR) <br>-Líder de grupo (VARCHAR)|
+| RF-59| El sistema tendrá el módulo grupos a la cual podrán acceder los roles: Instructores, Coordinador.| Los roles Instructores y Coordinador podrán: <br>-Filtrar horario por grupo <br>-Visualizar datos de cada grupo|
+| RF-60| El sistema permitirá registrar grupos a través de un formulario en la vista Grupos.| El usuario podrá ingresar: <br><br>-Número de grupo (INT)<br>-Líder de grupo ( VARCHAR) <br>-Trimestre de grupo (INT) <br>-Área del grupo (VARCHAR) <br>-Nivel de grupo (VARCHAR) <br>-Programa de Formación(VARCHAR)|
+| RF-61| El sistema no permitirá registrar más de un grupo con el mismo número de grupo.| El sistema validará la disponibilidad del número de grupo al momento del registro, impidiendo la creación de registros duplicados.|
+| RF-62| El sistema rellenará los campos de los datos de los grupos en el formulario “Crear trimestralización” usando el número de grupo.| Los datos a rellenar automáticamente son:  <br>-Líder de grupo ( VARCHAR) <br>-Trimestre de grupo (INT) <br>-Área del grupo (VARCHAR) <br>-Nivel de grupo (VARCHAR)
+<br>-Programa de Formación(VARCHAR)|
+| RF-63| El sistema verificará que el programa de formación del grupo corresponda con el nivel.| Se verifica que los programas de formación que se seleccionan para el grupo correspondan con el nivel de grupo.|
+| RF-64| Comprobar los componentes curriculares de los programas.| Validar los temas y  las evaluaciones de cada programa sean correctos y estén actualizados.|
+| RF-65| Se reestructurará el nombre del campo “descripción” y ahora se llamará justificación.| El sistema recibirá un cambio de terminología en la interfaz de usuario renombrando el campo descripción por justificación.|
+| RF-66| El sistema permitirá seleccionar la modalidad de formación ( Presencial, Virtual, A distancia).| El sistema agrega la selección modalidad al formulario del requisito 3. Selección que se agrega: <br><br>-Modalidad ( Presencial, Virtual, A distancia)|
+| RF-67| El sistema permitirá seleccionar los niveles de formación:  técnico, tecnólogo, auxiliar y operario.| El sistema agrega a la lista de niveles de formación : <br><br>-Auxiliar <br>-Profundización técnica <br>-Profundización tecnológica <br>-Complementaria <br>-Virtual|
+| RF-68| El sistema mostrará los programas de formación dependiendo del nivel del grupo.| El sistema solo mostrará los programas de formación dependiendo del nivel del grupo.|
+| RF-69| El sistema mostrará un badge de notificación en el ícono del módulo solicitudes cuando existan elementos pendientes de revisión.| Se visualizará un badge de notificación en el ícono del módulo solicitudes cuando: <br><br>- Se aprobó el horario <br>- Se hizo devolución del horario|
+| RF-70| El rol instructor podrá cambiar y recuperar contraseña.| El instructor podrá cambiar su contraseña recuperándola cuando lo necesite.|
+| RF-71| El sistema monitoreará la carga horaria de los instructores para no sobrepasar sus límites de hora según su tipo de contrato.| El sistema monitoreará la carga horaria de los instructores para no sobrepasar sus límites de hora según su tipo de contrato.|
+| RF-72| El sistema monitoreará las actividades extracurriculares de los instructores para que con estas no excedan su carga horaria.| El sistema deberá tener en cuenta las horas que los instructores hagan en actividades extracurriculares como semilleros o cursos complementarios a la hora de contar sus horas semanales de trabajo, en caso de no hacer ninguna de estas sus horas se mantendrán sin afección interna.|
+| RF-73| El sistema deberá de filtrar las zonas por el área.| El sistema contará con un botón de filtrar y se podrá seleccionar el área a filtrar.|
+| RF-74| Los roles coordinador, administrador e instructor podrán cerrar sesión cuando lo deseen.| el sistema permitirá a los roles de administrador, coordinador e instructor cerrar sesión cuando lo deseen.| 
+| RF-75| Para todos los roles la sesión se cerrará automáticamente después de 30 minutos de inactividad.| El sistema cerrará automáticamente la sesión de los perfiles de coordinador, administrador e instructor después de 30 minutos de inactividad en la aplicación web.|
+| RF-76| El sistema permitirá filtrar el módulo de historial por: Zona, Área, Trimestre, Fecha.| El sistema permitirá filtrar el módulo de historial por:<br><br>-Zona (INT) <br>-Área (VARCHAR) <br>-Trimestre (INT) <br>-Fecha (DATE)|
+| RF-77| El sistema permitirá a los roles Coordinador e Instructor ver y editar sus datos desde el módulo perfil.| Los datos editables serán:<br><br>-Nombre completo (VARCHAR) <br>-Correo electrónico (VARCHAR)|
+| RF-78| El sistema contará con una landing page que permite al usuario iniciar sesión o acceder como visitante.| El usuario podrá seleccionar entre: <br><br>-Iniciar sesión <br>-Ingresar como visualizador|
+| RF-79| El sistema validará, al momento de registrar un instructor, que no exista previamente uno con la misma información, con el fin de evitar registros duplicados.| Esta funcionalidad permite verificar automáticamente si el instructor que se intenta registrar ya se encuentra en la base de datos, garantizando la integridad de la información y evitando la duplicación de registros.|
