@@ -43,24 +43,24 @@
 | RF-37| El sistema permitirá reenviar los horarios devueltos.|
 | RF-38| El sistema enviará un aviso inmediato por correo electrónico al instructor informando la validación de su horario. |
 | RF-39| El sistema permitirá redireccionar al módulo de horarios editable desde el módulo de solicitudes.|
-| RF-40| El rol coordinador podrá aprobar los horarios.
-| RF-41| El rol coordinador tendrá acceso completo a todos los módulos de la aplicación.
-| RF-42| El rol instructor podrá crear horarios.
-| RF-43| El rol visualizador solo podrá visualizar el módulo horarios con restricciones.
-| RF-44| El rol visualizador podrá ingresar al sistema sin iniciar sesión.
-| RF-45| El rol administrador podrá crear cuentas de rol instructor.
-| RF-46| El rol instructor podrá enviar la trimestralización al rol coordinador.
-| RF-47| El rol instructor sólo podrá crear una trimestralización dependiendo de su área asignada.
-| RF-48| El rol instructor podrá iniciar sesión. 
-| RF-49| El rol coordinador podrá cambiar y recuperar contraseña.
-| RF-50| La contraseña deberá tener caracteres especiales para su seguridad.
-| RF-51| La contraseña será el documento de identidad al ser una cuenta nueva hasta que se haga el cambio de contraseña.
-| RF-52| El sistema permitirá habilitar o inhabilitar la visualización de la contraseña  al momento del login.
-| RF-53| El rol coordinador puede iniciar sesión.
-| RF-54| El rol administrador podrá crear los usuarios coordinadores.
-| RF-55| En el sistema solo se podrá tener un administrador registrado.
-| RF-56| Se reestructurará el nombre de los campos que hagan mención a “ficha” y se cambiará a grupo de aprendices.
-| RF-57| El  rol instructor podrá asociar un líder de grupo a cada grupo de aprendices.
+| RF-40| El rol coordinador podrá aprobar los horarios.|
+| RF-41| El rol coordinador tendrá acceso completo a todos los módulos de la aplicación.|
+| RF-42| El rol instructor podrá crear horarios.|
+| RF-43| El rol visualizador solo podrá visualizar el módulo horarios con restricciones.|
+| RF-44| El rol visualizador podrá ingresar al sistema sin iniciar sesión.|
+| RF-45| El rol administrador podrá crear cuentas de rol instructor.|
+| RF-46| El rol instructor podrá enviar la trimestralización al rol coordinador.|
+| RF-47| El rol instructor sólo podrá crear una trimestralización dependiendo de su área asignada.|
+| RF-48| El rol instructor podrá iniciar sesión. |
+| RF-49| El rol coordinador podrá cambiar y recuperar contraseña.|
+| RF-50| La contraseña deberá tener caracteres especiales para su seguridad.|
+| RF-51| La contraseña será el documento de identidad al ser una cuenta nueva hasta que se haga el cambio de contraseña.|
+| RF-52| El sistema permitirá habilitar o inhabilitar la visualización de la contraseña  al momento del login.|
+| RF-53| El rol coordinador puede iniciar sesión.|
+| RF-54| El rol administrador podrá crear los usuarios coordinadores.|
+| RF-55| En el sistema solo se podrá tener un administrador registrado.|
+| RF-56| Se reestructurará el nombre de los campos que hagan mención a “ficha” y se cambiará a grupo de aprendices.|
+| RF-57| El  rol instructor podrá asociar un líder de grupo a cada grupo de aprendices.|
 | RF-58| El sistema tendrá el módulo de grupos en el cuál se podrá administrar y visualizar los datos de los grupos.| RF-59| -- |
 | RF-60| El sistema tendrá el módulo grupos a la cual podrán acceder los roles: Instructores, Coordinador.
 | RF-61| El sistema permitirá registrar grupos a través de un formulario en la vista Grupos.
@@ -83,12 +83,7 @@
 | RF-78| El sistema permitirá a los roles Coordinador e Instructor ver y editar sus datos desde el módulo perfil.
 | RF-79| El sistema contará con una landing page que permite al usuario iniciar sesión o acceder como visitante.
 | RF-80| El sistema validará, al momento de registrar un instructor, que no exista previamente uno con la misma información, con el fin de evitar registros duplicados. 
-| RF-81| -- |
-| RF-82| -- |
-| RF-83| -- |
-| RF-84| -- |
-| RF-85| -- |
-| RF-86| -- |
-| RF-87| -- |
-| RF-88| -- |
-| RF-89| -- |
+
+**Requisitos agregados para la Fase 2 del proyecto**
+| No. de <br>requerimiento| Nombre requerimiento|
+| :--- | :--- |
