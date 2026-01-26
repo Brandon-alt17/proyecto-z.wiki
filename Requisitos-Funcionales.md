@@ -1,7 +1,7 @@
 | No. de <br>requerimiento| Nombre requerimiento| Descripción funcional de requerimiento |
 | :--- | :--- | :--- |
 | RF-1| El sistema tendrá una landing page |En la landing page se podrá elegir a donde quiere ir el usuario entre las opciones (horario, instructor, zonas, áreas, trimestre, y crear horario)|
-| RF-2| El usuario podrá visualizar el horario de cada zona |
+| RF-2| El usuario podrá visualizar el horario de cada zona | La información que el usuario visualizará será la siguiente: <br><br>-Número ficha <br>-Nivel de ficha <br>-Trimestre <br>-Instructor <br>-Tipo instructor <br>-Competencia|
 | RF-3| El sistema permite al usuario agregar información a un espacio libre del horario|
 | RF-4| El sistema permite al usuario actualizar la información que aparece en un campo ocupado del horario|
 | RF-5| El sistema permite al usuario inhabilitar un registro de horario de una zona
