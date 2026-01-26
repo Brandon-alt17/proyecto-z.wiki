@@ -13,6 +13,6 @@
      
       
 * [[Reglas del negocio]]
-* [[Especificación]]
+* [[Especificación de vista]]
 * [[Diseño técnico]]
 * [[Trazabilidad]]
