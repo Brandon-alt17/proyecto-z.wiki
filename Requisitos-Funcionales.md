@@ -61,28 +61,28 @@
 | RF-55| En el sistema solo se podrá tener un administrador registrado.|
 | RF-56| Se reestructurará el nombre de los campos que hagan mención a “ficha” y se cambiará a grupo de aprendices.|
 | RF-57| El  rol instructor podrá asociar un líder de grupo a cada grupo de aprendices.|
-| RF-58| El sistema tendrá el módulo de grupos en el cuál se podrá administrar y visualizar los datos de los grupos.| RF-59| -- |
-| RF-60| El sistema tendrá el módulo grupos a la cual podrán acceder los roles: Instructores, Coordinador.
-| RF-61| El sistema permitirá registrar grupos a través de un formulario en la vista Grupos.
-| RF-62| El sistema no permitirá registrar más de un grupo con el mismo número de grupo.
-| RF-63| El sistema rellenará los campos de los datos de los grupos en el formulario “Crear trimestralización” usando el número de grupo.
-| RF-64| El sistema verificará que el programa de formación del grupo corresponda con el nivel.
-| RF-65| Comprobar los componentes curriculares de los programas.
-| RF-66| Se reestructurará el nombre del campo “descripción” y ahora se llamará justificación. 
-| RF-67| El sistema permitirá seleccionar la modalidad de formación ( Presencial, Virtual, A distancia).
-| RF-68| El sistema permitirá seleccionar los niveles de formación:  técnico, tecnólogo, auxiliar y operario.
-| RF-69| El sistema mostrará los programas de formación dependiendo del nivel del grupo.
-| RF-70| El sistema mostrará un badge de notificación en el ícono del módulo solicitudes cuando existan elementos pendientes de revisión.
-| RF-71| El rol instructor podrá cambiar y recuperar contraseña.
-| RF-72| El sistema monitoreará la carga horaria de los instructores para no sobrepasar sus límites de hora según su tipo de contrato.
-| RF-73| El sistema monitoreará las actividades extracurriculares de los instructores para que con estas no excedan su carga horaria.
-| RF-74| El sistema deberá de filtrar las zonas por el área.
-| RF-75| Los roles coordinador, administrador e instructor podrán cerrar sesión cuando lo deseen.
-| RF-76| Para todos los roles la sesión se cerrará automáticamente después de 30 minutos de inactividad. 
-| RF-77| El sistema permitirá filtrar el módulo de historial por: Zona, Área, Trimestre, Fecha.
-| RF-78| El sistema permitirá a los roles Coordinador e Instructor ver y editar sus datos desde el módulo perfil.
-| RF-79| El sistema contará con una landing page que permite al usuario iniciar sesión o acceder como visitante.
-| RF-80| El sistema validará, al momento de registrar un instructor, que no exista previamente uno con la misma información, con el fin de evitar registros duplicados. 
+| RF-58| El sistema tendrá el módulo de grupos en el cuál se podrá administrar y visualizar los datos de los grupos.
+| RF-59| El sistema tendrá el módulo grupos a la cual podrán acceder los roles: Instructores, Coordinador.
+| RF-60| El sistema permitirá registrar grupos a través de un formulario en la vista Grupos.
+| RF-61| El sistema no permitirá registrar más de un grupo con el mismo número de grupo.
+| RF-62| El sistema rellenará los campos de los datos de los grupos en el formulario “Crear trimestralización” usando el número de grupo.
+| RF-63| El sistema verificará que el programa de formación del grupo corresponda con el nivel.
+| RF-64| Comprobar los componentes curriculares de los programas.
+| RF-65| Se reestructurará el nombre del campo “descripción” y ahora se llamará justificación. 
+| RF-66| El sistema permitirá seleccionar la modalidad de formación ( Presencial, Virtual, A distancia).
+| RF-67| El sistema permitirá seleccionar los niveles de formación:  técnico, tecnólogo, auxiliar y operario.
+| RF-68| El sistema mostrará los programas de formación dependiendo del nivel del grupo.
+| RF-69| El sistema mostrará un badge de notificación en el ícono del módulo solicitudes cuando existan elementos pendientes de revisión.
+| RF-70| El rol instructor podrá cambiar y recuperar contraseña.
+| RF-71| El sistema monitoreará la carga horaria de los instructores para no sobrepasar sus límites de hora según su tipo de contrato.
+| RF-72| El sistema monitoreará las actividades extracurriculares de los instructores para que con estas no excedan su carga horaria.
+| RF-73| El sistema deberá de filtrar las zonas por el área.
+| RF-74| Los roles coordinador, administrador e instructor podrán cerrar sesión cuando lo deseen.
+| RF-75| Para todos los roles la sesión se cerrará automáticamente después de 30 minutos de inactividad. 
+| RF-76| El sistema permitirá filtrar el módulo de historial por: Zona, Área, Trimestre, Fecha.
+| RF-77| El sistema permitirá a los roles Coordinador e Instructor ver y editar sus datos desde el módulo perfil.
+| RF-78| El sistema contará con una landing page que permite al usuario iniciar sesión o acceder como visitante.
+| RF-79| El sistema validará, al momento de registrar un instructor, que no exista previamente uno con la misma información, con el fin de evitar registros duplicados. 
 
 **Requisitos agregados para la Fase 2 del proyecto**
 | No. de <br>requerimiento| Nombre requerimiento|
