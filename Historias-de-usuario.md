@@ -2,7 +2,7 @@
 |------|--------|-------------|-------------|
 | [[HU001]] | Ver horarios  | Como usuario del sistema, quiero visualizar los horarios para conocer la programación disponible.  | astherdev |
 | [[HU002]] | Crear coordinadores  | Como administrador, quiero crear usuarios con el rol de coordinador para asignar responsabilidades dentro del sistema. | Brandon-alt17 |
-| [[HU003]] | Crear instructores | Como usuario con permiso de gestión, quiero crear usuarios con el rol de intructor para asignar responsabilidades dentro del sistema. | Lis-sir |
+| [[HU003]] | Gestionar Sidebar | | |
 | [[HU004]]| Iniciar sesión | Como usuario autorizado, quiero iniciar sesión en la aplicación web para acceder a las funcionalidades del sistema. | Lis-sir |
 | [[HU005]] | Gestionar áreas | Como usuario autorizado, quiero crear, editar y desactivar las áreas de los programas de formación para gestionar su organización.  | kev-dev-v |
 | [[HU006]] | Gestionar zonas | Como usuario autorizado, quiero crear, editar y desactivar las zonas de formacion para gestionar su organización. | kev-dev-v |
