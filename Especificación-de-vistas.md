@@ -9,4 +9,4 @@
 | [[VI07]] | Grupos | valu180 | [[HU015]] |
 | [[VI08]] | Establecer fecha trimestre | Lis-sir | [[HU016]] |
 | [[VI09]] | Descargar PDF Resumido | valu180 | [[HU023]] |
-| [[VI10]] | Iniciar Sesión | santiago-hb | |
+| [[VI10]] | Iniciar Sesión | santiago-hb | [[HU004]], [[HU014]] |
