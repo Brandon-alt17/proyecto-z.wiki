@@ -5,7 +5,7 @@
 | [[VI03]] | ||   |
 | [[VI04]] | Gestión coordinadores | Brandon-alt17 | [[HU002]] |
 | [[VI05]] | Gestión instructores | Brandon-alt17 | [[HU003]] |
-| [[VI06]] | | |  |
+| [[VI06]] | Gestión perfil| Brandon-alt17 | [[HU021]] |
 | [[VI07]] | | | |
 | [[VI08]] | | | |
 | [[VI09]] | |  ||
