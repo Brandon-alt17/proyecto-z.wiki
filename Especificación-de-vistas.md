@@ -7,6 +7,6 @@
 | [[VI05]] | Gestión instructores | Brandon-alt17 | [[HU003]] |
 | [[VI06]] | Gestión perfil| Brandon-alt17 | [[HU021]] |
 | [[VI07]] | | | |
-| [[VI08]] | | | |
+| [[VI08]] | Establecer fecha trimestre | Lis-sir | [[HU016]] |
 | [[VI09]] | |  ||
 | [[VI10]] | | | |
