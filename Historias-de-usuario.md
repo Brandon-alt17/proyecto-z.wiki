@@ -8,7 +8,7 @@
 | [[HU006]] | Gestionar zonas | Como usuario autorizado, quiero crear, editar y desactivar las zonas de formacion para gestionar su organización. | kev-dev-v |
 | [[HU007]] | Gestionar instructores | Como usuario autorizado, quiero crear, editar y desactivar usuarios con el rol de instructor para administrar su asignación dentro del sistema. | egEGisaac |
 | [[HU008]] | Gestionar cargas excel | Como usuario autorizado, quiero importar programas, competencias y RAE desde un archivo Excel para cargar la información de forma masiva en el sistema. | kevinx7276 |
-| [[HU009]]| Crear horario | Como usuario autorizado, quiero crear horarios para registrar la programación de actividades. | kev-dev-v |
+| [[HU009]]| -- | --| --|
 | [[HU010]] | Visualizar información sin autenticación | Como visualizador, quiero acceder al sistema sin iniciar sesión ni registrarme para consultar las funcionalidades públicas disponibles. | Brandon-alt17 |
 | [[HU011]] | Historial | Como usuario autorizado quiero ver el historial de los horarios inactivos para auditoria. | egEGisaac y juanessoto17 |
 | [[HU012]] | Solicitar aprobación de horario | Como instructor, quiero enviar un horario creado a revisión para que el coordinador lo valide y se serciore de que no haya conflictos | Lis-sir |
