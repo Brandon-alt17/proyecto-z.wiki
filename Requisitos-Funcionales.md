@@ -2,27 +2,27 @@
 | :--- | :--- | :--- |
 | RF-1| El sistema tendrá una landing page |En la landing page se podrá elegir a donde quiere ir el usuario entre las opciones (horario, instructor, zonas, áreas, trimestre, y crear horario)|
 | RF-2| El usuario podrá visualizar el horario de cada zona | La información que el usuario visualizará será la siguiente: <br><br>-Número ficha <br>-Nivel de ficha <br>-Trimestre <br>-Instructor <br>-Tipo instructor <br>-Competencia|
-| RF-3| El sistema permite al usuario agregar información a un espacio libre del horario|
-| RF-4| El sistema permite al usuario actualizar la información que aparece en un campo ocupado del horario|
-| RF-5| El sistema permite al usuario inhabilitar un registro de horario de una zona
-| RF-6| El sistema pedirá una confirmación para limpiar la información del horario|
-| RF-7| El sistema permite al usuario exportar en PDF el horario de una zona.|
-| RF-8| El sistema permite al usuario visualizar las zonas existentes|
-| RF-9| El sistema permite al usuario agregar zonas|
-| RF-10| El sistema permite al usuario actualizar las zonas|
-| RF-11| El sistema permite al usuario cambiar el estado de las zonas|
-| RF-12| El usuario podrá visualizar los instructores existentes|
-| RF-13| El sistema permite al usuario agregar instructores|
-| RF-14| El sistema permite al usuario actualizar la información de los instructores|
-| RF-15| El sistema permite al usuario cambiar el estado de los instructores|
-| RF-16| El usuario podrá visualizar las áreas existentes|
-| RF-17| El sistema permite al usuario agregar un área|
-| RF-18| El sistema permite al usuario actualizar la información de área|
-| RF-19| El sistema permite al usuario cambiar el estado de las áreas|
-| RF-20| El usuario podrá visualizar los trimestres existentes|
-| RF-21| El sistema permite al usuario agregar un trimestre|
-| RF-22| El sistema permite al usuario actualizar la información del trimestre|
-| RF-23| El sistema permite al usuario cambiar el estado de trimestre|
+| RF-3| El sistema permite al usuario agregar información a un espacio libre del horario| El usuario podrá ingresar/seleccionar la siguiente información:<br>-Área (Selección de lo registrado) <br>-Zona (Selección de lo registrado) <br>-Nivel de la ficha (Selección de lo registrado) <br>-Número de ficha (INT) <br>-Instructor (Selección de lo registrado) <br>-Trimestre (Selección de lo registrado) <br>-Día (Selección de lo registrado) <br>-Hora inicio (Selección de 6:00 hasta 22:00) <br>-Hora fin (Selección de 6:00 hasta 22:00) <br>-Competencia (VARCHAR) <br><br>La base de datos le asignará el ID.|
+| RF-4| El sistema permite al usuario actualizar la información que aparece en un campo ocupado del horario| El usuario podrá actualizar la información de la zona y hora seleccionada y la información que se actualizará será: <br> -Número Ficha <br>-Trimestre <br>-Instructor<br>-Competencia|
+| RF-5| El sistema permite al usuario inhabilitar un registro de horario de una zona.| El sistema hará un barrido de toda la información en el registro del horario de una zona y lo limpiará cambiando el estado del registro a (0) que se refiere ha inhabilitado.|
+| RF-6| El sistema pedirá una confirmación para limpiar la información del horario| El sistema le mostrará un mensaje de confirmación al usuario para que pueda limpiar la información.|
+| RF-7| El sistema permite al usuario exportar en PDF el horario de una zona.| El sistema generará un PDF con el horario de una zona y este se descargará.|
+| RF-8| El sistema permite al usuario visualizar las zonas existentes| El usuario podrá ver por una vista las zonas existentes.| 
+| RF-9| El sistema permite al usuario agregar zonas| El usuario podrá ingresar la siguiente información: <br>-Número de la zona <br>-Área (Se seleccionará de las áreas creadas) <br><br>La base de datos le asignará el ID.|
+| RF-10| El sistema permite al usuario actualizar las zonas| El usuario podrá actualizar la siguiente información: <br>-Número de la zona <br>-Área|
+| RF-11| El sistema permite al usuario cambiar el estado de las zonas| El usuario podrá habilitar (1) o inhabilitar (0) la zona (booleano), por defecto estará en (1).|
+| RF-12| El usuario podrá visualizar los instructores existentes| El usuario podrá ver por una vista los instructores existentes.|
+| RF-13| El sistema permite al usuario agregar instructores| El usuario podrá ingresar  la siguiente información: <br>-Nombre Instructor <br>-Tipo instructor (Selecciona entre Técnico, Transversal o mixto) <br><br>La base de datos le asignará el ID.|
+| RF-14| El sistema permite al usuario actualizar la información de los instructores| El usuario podrá actualizar la siguiente información: <br>-Nombre Instructor <br>-Tipo instructor|
+| RF-15| El sistema permite al usuario cambiar el estado de los instructores| El usuario podrá habilitar (1) o inhabilitar (0) al instructor (booleano), por defecto estará en (1).| 
+| RF-16| El usuario podrá visualizar las áreas existentes| El usuario podrá ver por una vista las áreas existentes.|
+| RF-17| El sistema permite al usuario agregar un área| El usuario podrá ingresar  la siguiente información: <br>-Nombre área (VARCHAR) <br><br>La base de datos le asignará el ID.|
+| RF-18| El sistema permite al usuario actualizar la información de área| El usuario podrá actualizar la siguiente información: <br>-Nombre área.|
+| RF-19| El sistema permite al usuario cambiar el estado de las áreas| El usuario podrá habilitar (1) o inhabilitar (0) el área (booleano), por defecto estará en (1).|
+| RF-20| El usuario podrá visualizar los trimestres existentes| El usuario podrá ver por una vista los trimestres existentes.|
+| RF-21| El sistema permite al usuario agregar un trimestre| El usuario podrá ingresar  la siguiente información: <br>-Número trimestre (En la base de datos)|
+| RF-22| El sistema permite al usuario actualizar la información del trimestre| El usuario podrá actualizar la siguiente información: <br>-Número trimestre|
+| RF-23| El sistema permite al usuario cambiar el estado de trimestre| El usuario podrá habilitar (1) o inhabilitar (0) el trimestre (booleano), por defecto estará en (1).|
 
 **Requisitos agregados para la Fase 2 del proyecto**
 | No. de <br>requerimiento| Nombre requerimiento| Descripción funcional de requerimiento |
