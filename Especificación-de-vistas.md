@@ -1,3 +1,3 @@
 | Vista| Nombre | Responsable | HU relacionada |
 |------|--------|-------------|----------------|
-| [[VI01]] | Programas de formación  | juanessoto17| [[HU18]] |
+| [[VI01]] | Programas de formación  | juanessoto17| [[HU018]] |
