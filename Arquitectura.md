@@ -1,4 +1,6 @@
 # Arquitectura
+<img width="332" height="802" alt="Image" src="https://github.com/user-attachments/assets/c0ea8d33-0cfb-4b37-969b-889acb56c550" />
+
 ### Explicación de flujo
 ### Estructura carpetas 
 ### Resumen rápido de roles 
