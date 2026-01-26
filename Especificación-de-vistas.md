@@ -1,7 +1,6 @@
 ### Vista: Programas de formación
 | Campo| Descripción|
 | :--- | :--- |
-| Vista | Programas de formación |
 | Roles |Administrador, Coordinador |
 | Acciones | Ver, crear, editar, activar, desactivar |
 | Componentes | Tabla, botón “Nuevo”, botón editar, switch estado |
