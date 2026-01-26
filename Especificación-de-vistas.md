@@ -1,3 +1,3 @@
-| Vista| Nombre | Responsable | 
-|------|--------|-------------|
-| [[VI01]] | Programas de formación  | astherdev |
+| Vista| Nombre | Responsable | HU relacionada |
+|------|--------|-------------|----------------|
+| [[VI01]] | Programas de formación  | juanessoto17|
