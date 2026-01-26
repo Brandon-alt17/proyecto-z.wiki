@@ -2,9 +2,6 @@
 ### Explicación de flujo
 ### Estructura carpetas 
 ### Resumen rápido de roles 
-<a href="TU_LINK_LARGO_AQUÍ" target="_blank">
-  <img src="https://img.shields.io/badge/DESCARGAR-DIAGRAMA-brightgreen?style=for-the-badge&logo=diagrams.net" alt="Descargar">
-</a>
 
 ### Diagrama de clase Fase 1
 <img width="800" height="700" alt="Image" src="https://github.com/user-attachments/assets/c5f82a29-72ca-46fd-887e-a8cbb3907441" />
@@ -36,3 +33,6 @@
 
 ### Trimestralizacion
 <img width="590" height="971" alt="Image" src="https://github.com/user-attachments/assets/8811545f-5502-4515-960f-790898c3f102" />
+
+### Diagrama de contexto Fase 2
+<img width="1000" height="500" alt="Image" src="https://github.com/user-attachments/assets/0e2a71ba-1b8b-4d12-8e6f-43e129471c91" />
