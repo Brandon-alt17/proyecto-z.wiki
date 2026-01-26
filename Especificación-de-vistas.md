@@ -1,7 +1,7 @@
 | Vista| Nombre | Responsable | HU relacionada |
 |------|--------|-------------|----------------|
 | [[VI01]] | Programas de formación  | juanessoto17| [[HU018]] |
-| [[VI02]] | ||   |
+| [[VI02]] | Vista solicitudes | Liss-sir | [[HU009]],[[HU012]],[[HU013]] |
 | [[VI03]] | ||   |
 | [[VI04]] | Gestión coordinadores | Brandon-alt17 | [[HU002]] |
 | [[VI05]] | Gestión instructores | Brandon-alt17 | [[HU003]] |
