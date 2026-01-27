@@ -4,7 +4,7 @@
 | [[VI02]] | Vista Solicitudes | Liss-sir | [[HU009]], [[HU012]], [[HU013]] | 2 |
 | [[VI03]] | Vista Horarios | astherdev |  [[HU001]], [[HU010]], [[HU022]],<br> [[HU023]], [[HU012]] | 1 | 
 | [[VI04]] | Vista Gestión coordinadores | Brandon-alt17 | [[HU002]] | 2 |
-| [[VI05]] | Vista Gestión instructores | Brandon-alt17 | [[HU003]] | 1 |
+| [[VI05]] | Vista Gestión instructores | Brandon-alt17 | [[HU007]] | 1 |
 | [[VI06]] | Vista Gestión perfil| Brandon-alt17 | [[HU021]] | 2 |
 | [[VI07]] | Vista Gestión grupos | valu180 | [[HU015]] | 2 |
 | [[VI08]] | Vista Gestión trimestres | Lis-sir | [[HU016]] | 2 | 
