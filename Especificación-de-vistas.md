@@ -8,6 +8,6 @@
 | [[VI06]] | Vista Gestión perfil| Brandon-alt17 | [[HU021]] | 2 |
 | [[VI07]] | Vista Grupos | valu180 | [[HU015]] | 2 |
 | [[VI08]] | Vista Establecer fecha trimestre | Lis-sir | [[HU016]] | 2 | 
-| [[VI09]] | Vista Descargar PDF Resumido | valu180 | [[HU023]] | 2 |
+| [[VI09]] | Vista --| -- | [[--]] | -- | 
 | [[VI10]] | Vista Iniciar Sesión | santiago-hb | [[HU004]], [[HU014]] | 2 |
  
