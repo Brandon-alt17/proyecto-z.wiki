@@ -1,7 +1,7 @@
 | Código | Nombre | Descripción | Responsable |
 |------|--------|-------------|-------------|
 | [[HU001]] | Gestionar horarios  | Como usuario del sistema, quiero visualizar los horarios para conocer la programación disponible.  | astherdev |
-| [[HU002]] | Crear coordinadores  | Como administrador, quiero crear usuarios con el rol de coordinador para asignar responsabilidades dentro del sistema. | Brandon-alt17 |
+| [[HU002]] | Gestionar coordinadores  | Como administrador, quiero crear usuarios con el rol de coordinador para asignar responsabilidades dentro del sistema. | Brandon-alt17 |
 | [[HU003]] | Visualizar opciones del sistema según rol en la sidebar |Como usuario autenticado del sistema, quiero visualizar en la sidebar únicamente las opciones permitidas según mi rol, para acceder solo a las funcionalidades autorizadas. |-- |
 | [[HU004]]| Iniciar sesión | Como usuario autorizado, quiero iniciar sesión en la aplicación web para acceder a las funcionalidades del sistema. | Lis-sir |
 | [[HU005]] | Gestionar áreas | Como usuario autorizado, quiero crear, editar y desactivar las áreas de los programas de formación para gestionar su organización.  | kev-dev-v |
