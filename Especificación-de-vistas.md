@@ -1,13 +1,13 @@
 | Vista| Nombre | Responsable | HU relacionada | Fase HU |
 |------|--------|-------------|--------|-|
-| [[VI01]] | Programas de formación  | juanessoto17| [[HU018]] | 1 |
+| [[VI01]] | Vista Programas de formación  | juanessoto17| [[HU018]] | 1 |
 | [[VI02]] | Vista solicitudes | Liss-sir | [[HU009]], [[HU012]], [[HU013]] | 2 |
 | [[VI03]] | Horario | astherdev |  [[HU001]], [[HU010]], [[HU022]],<br> [[HU023]], [[HU012]] | 1 | 
-| [[VI04]] | Gestión coordinadores | Brandon-alt17 | [[HU002]] | 2 |
-| [[VI05]] | Gestión instructores | Brandon-alt17 | [[HU003]] | 1 |
-| [[VI06]] | Gestión perfil| Brandon-alt17 | [[HU021]] | 2 |
-| [[VI07]] | Grupos | valu180 | [[HU015]] | 2 |
-| [[VI08]] | Establecer fecha trimestre | Lis-sir | [[HU016]] | 2 | 
+| [[VI04]] | Vista Gestión coordinadores | Brandon-alt17 | [[HU002]] | 2 |
+| [[VI05]] | Vista Gestión instructores | Brandon-alt17 | [[HU003]] | 1 |
+| [[VI06]] | Vista Gestión perfil| Brandon-alt17 | [[HU021]] | 2 |
+| [[VI07]] | Vista Grupos | valu180 | [[HU015]] | 2 |
+| [[VI08]] | Vista Establecer fecha trimestre | Lis-sir | [[HU016]] | 2 | 
 | [[VI09]] | Descargar PDF Resumido | valu180 | [[HU023]] | 2 |
 | [[VI10]] | Iniciar Sesión | santiago-hb | [[HU004]], [[HU014]] | 2 |
  
