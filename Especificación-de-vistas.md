@@ -1,6 +1,6 @@
 | Vista| Nombre | Responsable | HU relacionada | Fase HU |
 |------|--------|-------------|--------|-|
-| [[VI01]] | Vista Programas de formación  | juanessoto17| [[HU018]] | 1 |
+| [[VI01]] | Vista Gestión Programas de formación  | juanessoto17| [[HU018]] | 1 |
 | [[VI02]] | Vista Solicitudes | Liss-sir | [[HU009]], [[HU012]], [[HU013]] | 2 |
 | [[VI03]] | Vista Horarios | astherdev |  [[HU001]], [[HU010]], [[HU022]],<br> [[HU023]], [[HU012]] | 1 | 
 | [[VI04]] | Vista Gestión coordinadores | Brandon-alt17 | [[HU002]] | 2 |
@@ -12,4 +12,6 @@
 | [[VI10]] | Vista Iniciar Sesión | santiago-hb | [[HU004]], [[HU014]] | 2 |
 | [[VI11]] | Vista Gestión Áreas |--| [[]] | 1 |
 | [[VI12]] | Vista Gestión Zonas |--| [[]] | 1 |  
-| [[VI13]] | Vista Cargas exel |--| [[]] | 1 |  
+| [[VI13]] | Vista Cargas Excel |--| [[]] | 1 |  
+| [[VI13]] | Vista Gestión Competencias|--| [[]] | 1 |  
+| [[VI13]] | Vista Gestión Resultados de Aprendizaje|--| [[]] | 1 | 
