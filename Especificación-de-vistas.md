@@ -10,4 +10,5 @@
 | [[VI08]] | Vista Gestión trimestres | Lis-sir | [[HU016]] | 2 | 
 | [[VI09]] | Vista Landing Page |--| [[HU009]] | 2 | 
 | [[VI10]] | Vista Iniciar Sesión | santiago-hb | [[HU004]], [[HU014]] | 2 |
-| [[VI11]] | Vista Áreas |--| [[]] | 1 | 
+| [[VI11]] | Vista Gestión Áreas |--| [[]] | 1 |
+| [[VI12]] | Vista Gestión Zonas |--| [[]] | 1 |  
