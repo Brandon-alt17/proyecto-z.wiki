@@ -1,6 +1,6 @@
 | Vista| Nombre | Responsable <br>Fase 1| Responsable <br>Fase 2|HU relacionada | Fase HU |
 |------|--------|-------------|--------|-------|----------|
-| [[VI01]] | Vista Gestión Programas de formación  | juanessoto17|| [[HU018]] | 1 |
+| [[VI01]] | Vista Gestión Programas <br>de formación  | juanessoto17|| [[HU018]] | 1 |
 | [[VI02]] | Vista Solicitudes | No aplica |Liss-sir| [[HU009]], [[HU012]], [[HU013]] | 2 |
 | [[VI03]] | Vista Horarios | astherdev |valu180|  [[HU001]], [[HU010]], [[HU022]],<br> [[HU023]], [[HU012]] | 1 | 
 | [[VI04]] | Vista Gestión coordinadores || Brandon-alt17 | [[HU002]] | 2 |
