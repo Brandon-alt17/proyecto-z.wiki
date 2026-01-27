@@ -6,8 +6,8 @@
 | [[VI04]] | Vista Gestión coordinadores | Brandon-alt17 | [[HU002]] | 2 |
 | [[VI05]] | Vista Gestión instructores | Brandon-alt17 | [[HU003]] | 1 |
 | [[VI06]] | Vista Gestión perfil| Brandon-alt17 | [[HU021]] | 2 |
-| [[VI07]] | Vista Gestión Grupos | valu180 | [[HU015]] | 2 |
-| [[VI08]] | Vista Establecer fecha trimestre | Lis-sir | [[HU016]] | 2 | 
+| [[VI07]] | Vista Gestión grupos | valu180 | [[HU015]] | 2 |
+| [[VI08]] | Vista Gestión trimestres | Lis-sir | [[HU016]] | 2 | 
 | [[VI09]] | Vista --| -- | [[--]] | -- | 
 | [[VI10]] | Vista Iniciar Sesión | santiago-hb | [[HU004]], [[HU014]] | 2 |
  
