@@ -1,4 +1,4 @@
-| Vista| Nombre | Responsable | HU relacionada | Fase HU |
+| Vista| Nombre | Fase 1| Fase 2|HU relacionada | Fase HU |
 |------|--------|-------------|--------|-|
 | [[VI01]] | Vista Gestión Programas de formación  | juanessoto17| [[HU018]] | 1 |
 | [[VI02]] | Vista Solicitudes | Liss-sir | [[HU009]], [[HU012]], [[HU013]] | 2 |
