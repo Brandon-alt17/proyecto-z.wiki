@@ -12,3 +12,4 @@
 | [[VI10]] | Vista Iniciar Sesión | santiago-hb | [[HU004]], [[HU014]] | 2 |
 | [[VI11]] | Vista Gestión Áreas |--| [[]] | 1 |
 | [[VI12]] | Vista Gestión Zonas |--| [[]] | 1 |  
+| [[VI13]] | Vista Cargas exel |--| [[]] | 1 |  
