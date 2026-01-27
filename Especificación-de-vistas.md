@@ -15,3 +15,4 @@
 | [[VI13]] | Vista Cargas Excel |--| [[]] | 1 |  
 | [[VI13]] | Vista Gestión Competencias|--| [[]] | 1 |  
 | [[VI13]] | Vista Gestión Resultados de Aprendizaje|--| [[]] | 1 | 
+| [[VI13]] | Vista Historial|--| [[]] | 1 | 
