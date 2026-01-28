@@ -10,9 +10,9 @@
 | [[VI08]] | Vista Gestión trimestres |  |Lis-sir| [[HU016]] | 1 | 
 | [[VI09]] | Vista Landing Page |--|valu180| [[HU009]] | 2 | 
 | [[VI10]] | Vista Iniciar Sesión |--|santiago-hb| [[HU004]], [[HU014]] | 2 |
-| [[VI11]] | Vista Gestión Áreas || | [[HU005]] | 1 |
-| [[VI12]] | Vista Gestión Zonas || | [[HU006]] | 1 |  
-| [[VI13]] | Vista Cargas Excel ||| [[HU008]] | 1 |  
-| [[VI13]] | Vista Gestión Competencias||| [[HU019]] | 1 |  
-| [[VI13]] | Vista Gestión Resultados de Aprendizaje||| [[HU020]] | 1 | 
-| [[VI13]] | Vista Historial||| [[HU011]] | 1 | 
+| [[VI11]] | Vista Gestión Áreas |kev-dev-v| | [[HU005]] | 1 |
+| [[VI12]] | Vista Gestión Zonas |kev-dev-v| | [[HU006]] | 1 |  
+| [[VI13]] | Vista Cargas Excel |kevinx7276|| [[HU008]] | 1 |  
+| [[VI13]] | Vista Gestión Competencias|kev-dev-v|| [[HU019]] | 1 |  
+| [[VI13]] | Vista Gestión Resultados de Aprendizaje|kev-dev-v|| [[HU020]] | 1 | 
+| [[VI13]] | Vista Historial|egEGisaac y <br> juanessoto17|| [[HU011]] | 1 | 
