@@ -6,7 +6,7 @@
 | [[HU004]]| Iniciar sesión | Como usuario autorizado, quiero iniciar sesión en la aplicación web para acceder a las funcionalidades del sistema. | -- | santiago-hb | 2 |
 | [[HU005]] | Gestionar áreas | Como usuario autorizado, quiero crear, editar y desactivar las áreas de los programas de formación para gestionar su organización.  | kev-dev-v | -- | 1 |
 | [[HU006]] | Gestionar zonas | Como usuario autorizado, quiero crear, editar y desactivar las zonas de formacion para gestionar su organización. | kev-dev-v | -- | 1 |
-| [[HU007]] | Gestionar instructores | Como usuario autorizado, quiero crear, editar y desactivar usuarios con el rol de instructor para administrar su asignación dentro del sistema. | egEGisaac | -- | 1 |
+| [[HU007]] | Gestionar instructores | Como usuario autorizado, quiero crear, editar y desactivar usuarios con el rol de instructor para administrar su asignación dentro del sistema. | egEGisaac | santiago-hb | 1 |
 | [[HU008]] | Gestionar cargas excel | Como usuario autorizado, quiero importar programas, competencias y RAE desde un archivo Excel para cargar la información de forma masiva en el sistema. | kevinx7276 | -- | 1 |
 | [[HU009]]| Ver landing page | Como usuario, quiero que al ingresar al sistema, antes de loguearme, exista una landing page donde se muestren las opciones de iniciar sesión o ingresar como invitado, para poder elegir cómo acceder al sistema según mis necesidades| -- | valu180| 2 |
 | [[HU010]] | Visualizar información sin autenticación | Como visualizador, quiero acceder al sistema sin iniciar sesión ni registrarme para consultar las funcionalidades públicas disponibles. | -- | valu180 | 2 |
