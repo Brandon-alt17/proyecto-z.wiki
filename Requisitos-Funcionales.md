@@ -12,7 +12,7 @@
 | RF-10| El sistema permite al usuario actualizar las zonas| El usuario podrá actualizar la siguiente información: <br>-Número de la zona <br>-Área|
 | RF-11| El sistema permite al usuario cambiar el estado de las zonas| El usuario podrá habilitar (1) o inhabilitar (0) la zona (booleano), por defecto estará en (1).|
 | RF-12| El usuario podrá visualizar los instructores existentes| El usuario podrá ver por una vista los instructores existentes.|
-| RF-13| El sistema permite al usuario agregar instructores| El usuario podrá ingresar  la siguiente información: <br>-Nombre Instructor <br>-Tipo instructor (Selecciona entre Técnico, Transversal o mixto) <br> Correo electrónico<br><br>La base de datos le asignará el ID.|
+| RF-13| El sistema permite al usuario agregar instructores| El usuario podrá ingresar  la siguiente información: <br>-Nombre Instructor <br>-Tipo instructor (Selecciona entre Técnico, Transversal o mixto) <br> Correo electrónico<br><br>La base de datos le asignará el ID<br>Numero de documento<br>|
 | RF-14| El sistema permitirá al usuario actualizar la información del rol instructor| El usuario podrá actualizar la siguiente información: <br>-Nombre Instructor <br>-Tipo instructor <br>Correo electrónico<br>|
 | RF-15| El sistema permite al usuario cambiar el estado de los instructores| El usuario podrá habilitar (1) o inhabilitar (0) al instructor (booleano), por defecto estará en (1).| 
 | RF-16| El usuario podrá visualizar las áreas existentes| El usuario podrá ver por una vista las áreas existentes.|
