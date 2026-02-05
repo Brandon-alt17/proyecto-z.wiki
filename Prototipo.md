@@ -1,1 +1,1 @@
-Aquí irá el link del prototipado FUNCIONAL en FIGMA
+Consulta el prototipo navegable aquí: [Prototipado Figma](https://www.figma.com/proto/VBb5kOWhz4wP2ZbLANVVia/PROYECTO-0?node-id=0-1&t=ueniPGhXiRxw6gnN-1)
