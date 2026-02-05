@@ -10,11 +10,9 @@
 | Kevin Andrés Duarte Hurtado | [hh.andress78@gmail.com](mailto:hh.andress78@gmail.com) | [Kev-dev-v](https://github.com/Kev-dev-v) |
 | Isaac Echeverry García | [isaacecheverry53@gmail.com](mailto:isaacecheverry53@gmail.com) | [EGIsaac](https://github.com/EGIsaac) |
 | Luis Carlos Hernández Henao | [lchernandez4474@gmail.com](mailto:lchernandez4474@gmail.com) | [Astherdev](https://github.com/Astherdev) |
-| Santiago Hernández Becerra | [santiagohernandezbecerra@gmail.com](mailto:santiagohernandezbecerra@gmail.com) | [santiago-hb](https://github.com/santiago-hb) |
 | Samuel Monsalve Gomez | [Monsalvegomezsamuel2@gmail.com](mailto:Monsalvegomezsamuel2@gmail.com) | [SamuelMG1088](https://github.com/SamuelMG1088) |
 | Kevin Leandro Muñoz Duque | [kevinx7276@gmail.com](mailto:kevinx7276@gmail.com) | [Kevinx7276](https://github.com/Kevinx7276) |
 | Julian Osorio | [julianchin1226@gmail.com](mailto:julianchin1226@gmail.com) | [Osopardo1226](https://github.com/Osopardo1226) |
 | Laura Catalina Rubio Villa | [lauracrubiov@gmail.com](mailto:lauracrubiov@gmail.com) | [Laucrv](https://github.com/Laucrv) |
 | Juan Esteban Soto Cardona | [juanestebansotoc8@gmail.com](mailto:juanestebansotoc8@gmail.com) | [juanessoto17](https://github.com/juanessoto17) |
 | Lisseth Soto Monsalve | [lisisotomonsalve@gmail.com](mailto:lisisotomonsalve@gmail.com) | [Liss-sir](https://github.com/Liss-sir) |
-| Valentina Tapasco Tapasco | [valentapascota12@gmail.com](mailto:valentapascota12@gmail.com) | [valu180](https://github.com/valu180) |
