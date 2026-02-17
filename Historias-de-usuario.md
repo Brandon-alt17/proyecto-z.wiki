@@ -15,7 +15,7 @@
 | [[HU013]]| Aprobar solicitudes de horario | Como coordinador, quiero aprobar o rechazar un horario para que pueda cumplir con los criterios de aceptación. | -- | Lis-sir | 2 |
 | [[HU014]]| Cambiar contraseña  | Como usuario autorizado, quiero poder cambiar y recuperar mi contraseña para recuperar el acceso en caso de olvido. | -- |--| 2 |
 | [[HU015]]| Gestionar grupos | Como usuario autorizado, quiero acceder al modulo grupos para ver y crear grupos de formación | -- | -- | 2 |
-| [[HU016]]| Establecer fecha trimestre | Como usuario autorizado, quiero establecer la fecha de inicio y fin del trimestre para definir el periodo académico. | -- | Brandon-alt17 | 2 |
+| [[HU016]]| |  | -- | --| 2 |
 | [[HU017]]| Cerrar sesión | Como usuario autorizado, quiero cerrar sesión cuando lo desee para salir del sistema. | -- | Brandon-alt17| 2 |
 | [[HU018]]| Gestionar programas de formación | Como usuario autorizado, quiero crear, editar y desactivar los programas de formación para administrar su organización académica. | juanessoto17 | -- | 1 |
 | [[HU019]]| Gestionar competencias | Como usuario autorizado, quiero crear, editar y desactivar las competencias. | -kev-dev-v | -- | 1 |
