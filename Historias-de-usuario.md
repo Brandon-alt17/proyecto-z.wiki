@@ -17,7 +17,7 @@
 | [[HU015]]| Gestionar grupos | Como usuario autorizado, quiero acceder al modulo grupos para ver y crear grupos de formación | -- | SamuelMG1088 |
 | [[HU016]]| Gestionar trimestres| Como usuario autorizado, quiero crear, editar, buscar , desactivar y activar los trimestres para administrar su organización académica. | juanessoto17 | -|
 | [[HU017]]| Cerrar sesión | Como usuario autorizado, quiero cerrar sesión cuando lo desee para salir del sistema. | --|Brandon-alt17|
-| [[HU018]]| Gestionar programas de formación | Como usuario autorizado, quiero crear, editar y desactivar los programas de formación para administrar su organización académica. | juanessoto17 |-|
+| [[HU018]]| Gestionar programas de formación | Como usuario autorizado, quiero crear, editar y desactivar los programas de formación para administrar su organización académica. | juanessoto17 |Jhonatan1217|
 | [[HU019]]| Gestionar competencias | Como usuario autorizado, quiero crear, editar y desactivar las competencias. | -kev-dev-v | - |
 | [[HU020]]| Gestionar  resultados de aprendizaje (RAE) | Como usuario autorizado, quiero crear, editar, filtrar y desactivar los resultados de aprendizaje (RAE) para administrar su organización académica. | kev-dev-v | - |
 | [[HU021]]| Gestionar  perfil de usuario | Como usuario autorizado, quiero ver y editar los datos de mi perfil para mantener mi información personal actualizada. | Brandon-alt17 | - |
