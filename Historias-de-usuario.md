@@ -11,8 +11,8 @@
 | [[HU009]]| Ver landing page | Como usuario, quiero que al ingresar al sistema, antes de loguearme, exista una landing page donde se muestren las opciones de iniciar sesión o ingresar como invitado, para poder elegir cómo acceder al sistema según mis necesidades| -- | kevinx7276 |
 | [[HU010]] | Visualizar información sin autenticación | Como visualizador, quiero acceder al sistema sin iniciar sesión ni registrarme para consultar las funcionalidades públicas disponibles. | -- | astherdev|
 | [[HU011]] | Historial | Como usuario autorizado quiero ver el historial de los horarios inactivos para auditoria. | egEGisaac y juanessoto17 |SamuelMG1088|
-| [[HU012]] | Solicitar aprobación de horario | Como instructor, quiero enviar un horario creado a revisión para que el coordinador lo valide y se serciore de que no haya conflictos | Lis-sir | -|
-| [[HU013]]| Aprobar solicitudes de horario | Como coordinador, quiero aprobar o rechazar un horario para que pueda cumplir con los criterios de aceptación. | Lis-sir | -|
+| [[HU012]] | Solicitar aprobación de horario | Como instructor, quiero enviar un horario creado a revisión para que el coordinador lo valide y se serciore de que no haya conflictos | -- |astherdev|
+| [[HU013]]| Aprobar solicitudes de horario | Como coordinador, quiero aprobar o rechazar un horario para que pueda cumplir con los criterios de aceptación. | -- | Lis-sir|
 | [[HU014]]| Cambiar contraseña| Como usuario autorizado, quiero poder cambiar y recuperar mi contraseña para recuperar el acceso en caso de olvido.|-- |
 | [[HU015]]| Gestionar grupos | Como usuario autorizado, quiero acceder al modulo grupos para ver y crear grupos de formación | -- | -- |
 | [[HU016]]| Gestionar trimestres| Como usuario autorizado, quiero crear, editar, buscar , desactivar y activar los trimestres para administrar su organización académica. | juanessoto17 | -|
