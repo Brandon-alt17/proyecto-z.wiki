@@ -24,4 +24,3 @@
 | [[HU022]]| Descargar reporte | Como usuario autorizado, quiero descargar el reporte del horario en formato PDF para consultarlo y conservarlo en formato digital | egEGisaac | -|
 | [[HU023]]| Descargar reporte resumido | Como usuario autorizado, quiero descargar el reporte resumido del horario en formato PDF para para visualizar rápidamente la información principal y facilitar su revisión. | -- | -|
 | [[HU024]]| Solicitar cambio de datos sensibles del perfil | Como usuario autorizado, quiero solicitar el cambio de mis datos sensibles para que un administrador o coordinador los revise y apruebe, controlando la seguridad y control de la información personal. | Brandon-alt17 | - |
-| [[HU025]]| Aprobar solicitudes de cambio de datos sensible | Como usuario autorizado, quiero aceptar o rechazar una solicitud de cambio de datos sensibles, para tener un control de los datos y la seguridad de los usuarios . | -- |Lis-sir|
