@@ -1,7 +1,7 @@
 | Código | Nombre | Descripción | Responsable | Responsable F2 |
 |------|--------|-------------|---------|------|
 | [[HU001]] | Gestionar trimestralización | Como usuario del sistema, quiero visualizar los horarios para conocer la programación disponible.  | astherdev |astherdev |
-| [[HU002]] | |
+| [[HU002]] |Aprobar solicitudes de cambio de datos sensible |Como usuario autorizado, quiero aceptar o rechazar una solicitud de cambio de datos sensibles, para tener un control de los datos y la seguridad de los usuarios .|
 | [[HU003]] | Visualizar opciones del sistema según rol en la sidebar |Como usuario autenticado del sistema, quiero visualizar en la sidebar únicamente las opciones permitidas según mi rol, para acceder solo a las funcionalidades autorizadas. | Laucrv |Laucrv |
 | [[HU004]]| Iniciar sesión | Como usuario autorizado, quiero iniciar sesión en la aplicación web para acceder a las funcionalidades del sistema. | -- |Kevinx7276|
 | [[HU005]] | Gestionar áreas | Como usuario autorizado, quiero crear, editar y desactivar las áreas de los programas de formación para gestionar su organización.  | kev-dev-v | Jhonatan1217|
